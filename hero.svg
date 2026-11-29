@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+  <title id="t">Soft sunrise over warm hills</title>
+  <desc id="d">A gentle blush and peach sky with a glowing sun rising over layered rose and terracotta hills, a calm image of hope.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe3dc"/>
+      <stop offset="0.55" stop-color="#fcd9c8"/>
+      <stop offset="1" stop-color="#fdebd6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff1d8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#fbc9a6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="380" fill="url(#sky)"/>
+  <circle cx="780" cy="250" r="190" fill="url(#glow)"/>
+  <circle cx="780" cy="250" r="58" fill="#f6b48a"/>
+  <g fill="#ffffff" opacity="0.7">
+    <ellipse cx="230" cy="95" rx="78" ry="16"/>
+    <ellipse cx="285" cy="82" rx="48" ry="12"/>
+    <ellipse cx="990" cy="75" rx="84" ry="15"/>
+    <ellipse cx="1050" cy="62" rx="50" ry="11"/>
+  </g>
+  <path d="M0 262 C150 215 300 235 450 258 C600 282 700 228 860 244 C1000 258 1100 228 1200 248 L1200 380 L0 380 Z" fill="#f2c4b4"/>
+  <path d="M0 305 C200 268 330 298 520 308 C720 318 860 280 1040 300 C1120 308 1170 300 1200 295 L1200 380 L0 380 Z" fill="#e8a893"/>
+  <path d="M0 346 C180 326 360 350 560 350 C760 350 940 326 1200 340 L1200 380 L0 380 Z" fill="#d98c74"/>
+</svg>

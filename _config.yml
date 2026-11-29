@@ -1,5 +1,8 @@
-title: Cancer Care
-description: Understanding late-stage cancer diagnosis and supporting the people around the patient
+title: Beside You
+description: Early detection, support for patients and caregivers, and real stories from people diagnosed late
 theme: jekyll-theme-cayman
 show_downloads: false
 lang: en
+exclude:
+  - README.md
+  - assets/images/README.md
